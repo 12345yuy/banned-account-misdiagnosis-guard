@@ -1,0 +1,12 @@
+# Example record shape only. Never commit a real error record,
+# real account identifiers, or credentials.
+
+# The platform's human-readable failure message (invented example).
+message: "Account banned. Device signature could not be verified."
+
+# HTTP status observed alongside the failure, if any.
+http_status: 403
+
+# Machine-readable error code, if the platform provides one.
+# Ban codes outrank device/network wording in classification.
+error_code: "ACCOUNT_BANNED"
